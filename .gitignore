@@ -1,0 +1,31 @@
+# Backend
+erp_backend/vendor/
+erp_backend/node_modules/
+erp_backend/.env
+erp_backend/storage/*.key
+erp_backend/storage/framework/cache/data/*
+erp_backend/storage/framework/sessions/*
+erp_backend/storage/framework/views/*
+erp_backend/storage/logs/*
+erp_backend/database/database.sqlite
+erp_backend/.phpunit.result.cache
+
+# Frontend
+erp_frontend/.dart_tool/
+erp_frontend/.packages
+erp_frontend/build/
+erp_frontend/.flutter-plugins
+erp_frontend/.flutter-plugins-dependencies
+erp_frontend/android/
+erp_frontend/ios/
+erp_frontend/linux/
+erp_frontend/macos/
+erp_frontend/windows/
+erp_frontend/web/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+.DS_Store
